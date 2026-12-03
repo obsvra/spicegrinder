@@ -7,7 +7,7 @@
     },
     {
       "path": "docs/Verifying-Release-Signatures.md",
-      "sha256": "0a3c819fe6757fe81f5303c1fa981c3e6dadd9463b41ee937bb6d03cca7c3f33"
+      "sha256": "a1b300d001783820e17358d0185410deee3610a261028d2a5309a358f210b770"
     },
     {
       "path": "docs/spicegrinder-codesign.pem",
@@ -17,10 +17,10 @@
   "owned": [
     {
       "path": "README.md",
-      "sha256": "f892de93fbb60ee55bd7e2ae92bcbbd56a230e2088ff729dbbea2359351fb531"
+      "sha256": "37f92287299aeab1f20bf31be2577dd2935cb6f474811020316662756999f395"
     }
   ],
   "schema": 1,
-  "snapshot_id": "17b3be634cbd6a06",
+  "snapshot_id": "8e97ecc591ecb2eb",
   "target": "free-repo"
 }

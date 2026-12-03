@@ -17,7 +17,7 @@
 
 ## The jar signature
 
-Every SpiceGrinder release jar (`spicegrinder-<version>-free.jar` / `spicegrinder-<version>-pro.jar`, whether you got it as a standalone jar or unzipped it from inside a jpackage app-image) is signed with SpiceGrinder's own code-signing certificate. This is a self-signed certificate, not one issued by a public certificate authority; see "What this does and doesn't prove" below for exactly what that means. The short version: it lets you confirm a jar you have is byte-for-byte what was actually signed and shipped, not a copy someone modified afterward.
+Every SpiceGrinder release jar (`spicegrinder-<version>-free.jar` / `spicegrinder-<version>-pro.jar`, whether you got it as a standalone jar or unzipped it from the JRE-dependent zip) is signed with SpiceGrinder's own code-signing certificate. This is a self-signed certificate, not one issued by a public certificate authority; see "What this does and doesn't prove" below for exactly what that means. The short version: it lets you confirm a jar you have is byte-for-byte what was actually signed and shipped, not a copy someone modified afterward. The copy inside the apps and installers is that same jar with its signature and package seals taken out, because Java can't keep signed classes in the startup cache that makes the tools start quickly; there, the app itself carries the signature (Apple Developer ID on macOS, Obsvra's Authenticode signature on Windows, as above).
 
 ## The certificate
 
